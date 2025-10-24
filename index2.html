@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop.co | Casual</title>
+    <link rel="stylesheet" href="style3.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+      <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+  </head>
+  <body>
+    <!-- Promo Banner -->
+    <div class="promo">
+      Sign up and get 20% off your first order.
+       <a href="signup.html">Sign Up Now</a>
+    </div>
+<header class="header">
+  <div class="container header-inner">
+    <h1 class="logo">SHOP.CO</h1>
+  <!-- 🔹 Navbar -->
+    <nav class="nav">
+      <div class="dropdown" target="_blank">
+        <button class="dropbtn">
+          Shop <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="dropdown-content">
+          <a href="#" target="_blank">Men</a>
+          <a href="#" target="_blank">Women</a>
+          <a href="#" target="_blank">Kids</a>
+        </div>
+      </div>
+      <a href="index2.html" target="_blank">On Sale</a>
+      <a href="index3.html" target="_blank">New Arrivals</a>
+      <a href="index4.html" target="_blank">Brands</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search for products..." />
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+    </div>
+
+    <div class="icons">
+      <i class="fa-regular fa-user icon"></i>
+      <i class="fa-solid fa-cart-shopping icon"></i>
+    </div>
+  </div>
+</header>
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">Home / <span>Casual</span></div>
+
+    <main class="main-container">
+      <!-- Sidebar Filters -->
+      <aside class="sidebar">
+        <h3>Filters</h3>
+</section>
+        <div class="filter-group">
+          <h4>Category</h4>
+          <ul>
+            <li>T-shirts</li>
+            <li>Shorts</li>
+            <li>Shirts</li>
+            <li>Hoodie</li>
+            <li>Jeans</li>
+          </ul>
+        </div>
+
+        <div class="filter-group">
+          <h4>Price</h4>
+          <div class="price-range">
+            <span>$50</span>
+            <input type="range" min="50" max="300" value="150" />
+            <span>$200</span>
+          </div>
+        </div>
+        <section class="product-options-section">
+    <div class="product-options">
+      <!-- <h2>Select Your Options</h2> -->
+
+      <!-- Colors -->
+      <div class="option-group">
+        <h3>Choose Color</h3>
+        <div class="colors">
+          <div class="color" style="background: red;"></div>
+          <div class="color" style="background: blue;"></div>
+          <div class="color" style="background: green;"></div>
+          <div class="color" style="background: black;"></div>
+        </div>
+      </div>
+
+      <!-- Size -->
+      <div class="option-group">
+        <h3>Choose Size</h3>
+        <div class="sizes">
+          <div class="size">S</div>
+          <div class="size">M</div>
+          <div class="size">L</div>
+          <div class="size">XL</div>
+        </div>
+      </div>
+
+      <button class="apply">Apply</button>
+    </div>
+  </section>
+        <div class="filter-group">
+          <h4>Dress Style</h4>
+          <ul>
+            <li>Casual</li>
+            <li>Formal</li>
+            <li>Party</li>
+            <li>Gym</li>
+          </ul>
+        </div>
+
+        <button class="apply">Apply Filter</button>
+      </aside>
+
+  <!-- Products Section -->
+  <div class="products-section">
+    <!-- Title + Sort -->
+    <div class="section-header">
+      <div class="title">
+        <h2>Casual</h2>
+        <p>Explore our range of casual wear perfect for everyday comfort and style.</p>
+      </div>
+      <div class="sort">
+        <label for="sort">Sort by:</label>
+        <select id="sort">
+          <option>Most Popular</option>
+          <option>Newest</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+      <!-- Product Grid -->
+      <section class="products">
+        <div class="card">
+          <img src="images/image 8 (2).png" alt="" />
+          <h3>Gradient Graphic T-shirt</h3>
+          <p class="rating">⭐⭐⭐☆☆ (3.5/5)</p>
+          <p class="price">$145</p>
+        </div>
+        <div class="card">
+          <img src="images/image 9 (2).png" alt="" />
+          <h3>Polo with Tipping Details</h3>
+          <p class="rating">⭐⭐⭐⭐☆ (4.5/5)</p>
+          <p class="price">$180</p>
+        </div>
+        <div class="card">
+          <img src="images/image 10 (2).png" alt="" />
+          <h3>Black Striped T-shirt</h3>
+          <p class="rating">⭐⭐⭐⭐⭐ (5.0/5)</p>
+          <p class="price"><span class="old">$160</span> $120 <span class="sale">-30%</span></p>
+        </div>
+        <div class="card">
+          <img src="images/image 8.png" alt="" />
+          <h3>Skinny Fit Jeans</h3>
+          <p class="rating">⭐⭐⭐☆☆ (3.5/5)</p>
+          <p class="price"><span class="old">$260</span> $240 <span class="sale">-20%</span></p>
+        </div>
+        <div class="card">
+          <img src="images/image 9.png" alt="" />
+          <h3>Checkered Shirt</h3>
+          <p class="rating">⭐⭐⭐⭐☆ (4.5/5)</p>
+          <p class="price">$180</p>
+        </div>
+        <div class="card">
+          <img src="images/image 10.png" alt="" />
+          <h3>Sleeve Striped T-shirt</h3>
+          <p class="rating">⭐⭐⭐⭐☆ (4.5/5)</p>
+          <p class="price"><span class="old">$160</span> $130 <span class="sale">-30%</span></p>
+        </div>
+        <div class="card">
+          <img src="images/image 7 (1).png" alt="" />
+          <h3>Vertical Striped Shirt</h3>
+          <p class="rating">⭐⭐⭐⭐⭐ (5.0/5)</p>
+          <p class="price"><span class="old">$232</span> $212 <span class="sale">-20%</span></p>
+        </div>
+        <div class="card">
+          <img src="images/image 8 (1).png" alt="" />
+          <h3>Courage Graphic T-shirt</h3>
+          <p class="rating">⭐⭐⭐⭐☆ (4.0/5)</p>
+          <p class="price">$145</p>
+        </div>
+        <div class="card">
+          <img src="images/image 9 (1).png" alt="" />
+          <h3>Loose Fit Bermuda Shorts</h3>
+          <p class="rating">⭐⭐☆ (3.0/5)</p>
+          <p class="price">$80</p>
+        </div>
+      </section>
+    </main>
+<!-- NEW LETTER -->
+ <section class="newsletter-section">
+  <div class="newsletter-box">
+    <h2>STAY UP TO DATE ABOUT <br>OUR LATEST OFFERS</h2>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter your email address" required />
+      <button type="submit">Subscribe to Newsletter</button>
+    </form>
+  </div>
+</section>
+    <!-- Footer -->
+      <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column about">
+      <h3>SHOP.CO</h3>
+      <p>We have clothes that suit your style and which you’re proud to wear. From women to men.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="footer-column">
+      <h4>COMPANY</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Works</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>HELP</h4>
+      <ul>
+        <li><a href="#">Customer Support</a></li>
+        <li><a href="#">Delivery Details</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>FAQ</h4>
+      <ul>
+        <li><a href="#">Account</a></li>
+        <li><a href="#">Manage Deliveries</a></li>
+        <li><a href="#">Orders</a></li>
+        <li><a href="#">Payments</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>RESOURCES</h4>
+      <ul>
+        <li><a href="#">Free eBooks</a></li>
+        <li><a href="#">Development Tutorial</a></li>
+        <li><a href="#">How to - Blog</a></li>
+        <li><a href="#">Youtube Playlist</a></li>
+      </ul>
+    </div>
+  </div>
+<footer class="footer">
+  <div class="footer-bottom">
+    <p>© 2025 Your Company. All rights reserved.</p>
+
+    <div class="payment-methods">
+      <div class="payment-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" />
+      </div>
+      <div class="payment-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/MasterCard_Logo.svg" alt="Mastercard" />
+      </div>
+      <div class="payment-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/PayPal_logo.svg" alt="Apple Pay" />
+      </div>
+      <div class="payment-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="PayPal" />
+      </div>
+    </div>
+  </div>
+</footer>
+  <script>
+  // Color
+  const colors = document.querySelectorAll(".color");
+  colors.forEach(color => {
+    color.addEventListener("click", () => {
+      colors.forEach(c => c.classList.remove("active"));
+      color.classList.add("active");
+    });
+  });
+
+  // Size
+  const sizes = document.querySelectorAll(".size");
+  sizes.forEach(size => {
+    size.addEventListener("click", () => {
+      sizes.forEach(s => s.classList.remove("active"));
+      size.classList.add("active");
+    });
+  });
+
+  // Btn
+  document.querySelector(".apply").addEventListener("click", () => {
+    const selectedColor = document.querySelector(".color.active");
+    const selectedSize = document.querySelector(".size.active");
+
+    const colorValue = selectedColor
+      ? selectedColor.style.background
+      : "none";
+    const sizeValue = selectedSize
+      ? selectedSize.textContent
+      : "none";
+    alert(`Color: ${colorValue}\nSize: ${sizeValue}`);
+  }); 
+      
+    // ======= عداد السلة =======
+const cartIcon = document.querySelector(".fa-cart-shopping");
+
+// إنشاء عنصر العدّاد
+const cartBadge = document.createElement("span");
+cartBadge.classList.add("cart-badge");
+cartBadge.textContent = "0";
+cartIcon.parentElement.style.position = "relative";
+cartBadge.style.position = "absolute";
+cartBadge.style.top = "-6px";
+cartBadge.style.right = "-10px";
+cartBadge.style.background = "#ff4747";
+cartBadge.style.color = "#fff";
+cartBadge.style.borderRadius = "50%";
+cartBadge.style.padding = "2px 6px";
+cartBadge.style.fontSize = "12px";
+cartBadge.style.fontWeight = "bold";
+cartBadge.style.lineHeight = "1";
+cartBadge.style.minWidth = "18px";
+cartBadge.style.textAlign = "center";
+cartIcon.parentElement.appendChild(cartBadge);
+
+// تحديث العداد عند الضغط على زر الإضافة
+let cartCount = 0;
+addToCartBtn.addEventListener("click", () => {
+  cartCount += quantity;
+  cartBadge.textContent = cartCount;
+});     
+</script>
+  </body>
+</html> 
